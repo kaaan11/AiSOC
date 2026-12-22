@@ -55,6 +55,7 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  "aisoc_ai_threat_coverage",
 ] as const;
 
 describe("tool registry", () => {

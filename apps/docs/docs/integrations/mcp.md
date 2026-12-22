@@ -145,6 +145,7 @@ graph LR
 | `aisoc_list_forensic_collections` | Forensic collections requested on a case and whether they ran. |
 | `aisoc_read_forensic_collection` | State of an approved collection and a bounded page of what it found. |
 | `aisoc_query_detections` | Search detection rules by name, MITRE technique, or tag. |
+| `aisoc_ai_threat_coverage` | MITRE ATLAS and OWASP LLM Top 10 coverage by loaded rules, with gaps; ATT&CK-only coverage reported apart. |
 | `aisoc_get_detection_rule` | Inspect a single rule (logic, fixtures, FP notes). |
 | `aisoc_list_investigations` | Page through agent investigation runs. |
 | `aisoc_get_investigation` | Run summary (status, duration, agents involved, cost). |
