@@ -55,6 +55,8 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  // The MCP gateway's per-agent allow-lists.
+  "aisoc_mcp_gateway_policies",
 ] as const;
 
 describe("tool registry", () => {

@@ -11,6 +11,7 @@
 import { listActionsTool, previewActionTool } from "./actions.js";
 import { scaleReportTool } from "./scaleReport.js";
 import { caseSharesTool } from "./caseShares.js";
+import { mcpGatewayPoliciesTool } from "./aiEstate.js";
 import { getAlertTool, listAlertsTool } from "./alerts.js";
 import { forensicPlanTool, listForensicCollectionsTool, readForensicCollectionTool } from "./forensics.js";
 import {
@@ -55,6 +56,8 @@ export const ALL_TOOLS: ToolDefinition[] = [
   drillTargetsTool,
   getInvestigationTool,
   getTriageVerdictTool,
+  // The MCP gateway's per-agent allow-lists. Read-only.
+  mcpGatewayPoliciesTool,
   crawlTransparencyTool,
   // The dated scale report. Read-only.
   scaleReportTool,

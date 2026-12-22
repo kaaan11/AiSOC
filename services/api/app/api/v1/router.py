@@ -71,6 +71,7 @@ from app.api.v1.endpoints import (
     llm_status,
     marketplace,
     mcp_access,
+    mcp_gateway,
     mcp_servers,
     metrics,
     mfa,
@@ -500,6 +501,8 @@ api_router.include_router(ai_assets.router)
 # Sharing a case with outside responders, and the recipient's token-authenticated view.
 api_router.include_router(case_shares.router)
 api_router.include_router(case_shares.shared_router)
+# Per-agent MCP tool allow-lists the MCP gateway in packages/aisoc-ai-sdk enforces.
+api_router.include_router(mcp_gateway.router)
 api_router.include_router(ai_chat_compliance.router)
 
 # Case war rooms — depth 9.4. One action opens a Slack channel for a case,
