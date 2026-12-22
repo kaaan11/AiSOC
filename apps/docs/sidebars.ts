@@ -289,6 +289,7 @@ const sidebars: SidebarsConfig = {
       label: "Integrations",
       items: [
         "integrations/mcp",
+        "integrations/a2a",
         "integrations/siem-writeback",
         "integrations/misp-push",
         "integrations/netapi-threat-feed",

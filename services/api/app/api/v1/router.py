@@ -3,6 +3,7 @@
 from fastapi import APIRouter
 
 from app.api.v1.endpoints import (
+    a2a,
     access_conditions,
     access_review,
     action_undo,
@@ -500,6 +501,8 @@ api_router.include_router(ai_assets.router)
 # Sharing a case with outside responders, and the recipient's token-authenticated view.
 api_router.include_router(case_shares.router)
 api_router.include_router(case_shares.shared_router)
+# A2A, both ways: AiSOC's JSON-RPC endpoint and its registry of outside agents.
+api_router.include_router(a2a.router)
 api_router.include_router(ai_chat_compliance.router)
 
 # Case war rooms — depth 9.4. One action opens a Slack channel for a case,

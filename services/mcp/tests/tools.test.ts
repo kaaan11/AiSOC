@@ -55,6 +55,8 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  // Outside A2A agents and the work delegated to them.
+  "aisoc_agent_delegations",
 ] as const;
 
 describe("tool registry", () => {
