@@ -34,6 +34,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   workflow takes the reference run on a self-hosted runner labelled
   `aisoc-reference`. API at `/api/v1/performance/scale-report`, MCP tool
   `aisoc_scale_report`, a panel in Settings, Deployment.
+- **Threat intelligence now leads to action.** When an alert's intelligence
+  says a user's credentials are exposed, AiSOC proposes a password reset in
+  the approval queue; when a domain imitates the brand, it opens a takedown
+  case. Signals come from the alert's enrichment (Cyble Vision brand risk,
+  dark-web credential mentions) and the Entra leaked-credentials rule. Each
+  tenant can switch either off. API under `/api/v1/intel-actions`, MCP tool
+  `aisoc_intel_actions`, a panel on the Threat Intelligence page, and
+  `concepts/intel-actions` in the docs.
 
 ### Fixed
 

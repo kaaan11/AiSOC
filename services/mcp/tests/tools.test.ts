@@ -55,6 +55,8 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  // What threat intelligence led to.
+  "aisoc_intel_actions",
 ] as const;
 
 describe("tool registry", () => {

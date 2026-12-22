@@ -61,6 +61,7 @@ from app.api.v1.endpoints import (
     inbox_itsm,
     insider_threat,
     insights,
+    intel_actions,
     investigations,
     kill_switch,
     knowledge_base,
@@ -500,6 +501,8 @@ api_router.include_router(ai_assets.router)
 # Sharing a case with outside responders, and the recipient's token-authenticated view.
 api_router.include_router(case_shares.router)
 api_router.include_router(case_shares.shared_router)
+# Threat intelligence turned into governed action: leaked credentials, brand impersonation.
+api_router.include_router(intel_actions.router)
 api_router.include_router(ai_chat_compliance.router)
 
 # Case war rooms — depth 9.4. One action opens a Slack channel for a case,
