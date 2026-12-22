@@ -11,6 +11,7 @@
 import { listActionsTool, previewActionTool } from "./actions.js";
 import { scaleReportTool } from "./scaleReport.js";
 import { caseSharesTool } from "./caseShares.js";
+import { securityLakeDeliveriesTool } from "./securityLake.js";
 import { getAlertTool, listAlertsTool } from "./alerts.js";
 import { forensicPlanTool, listForensicCollectionsTool, readForensicCollectionTool } from "./forensics.js";
 import {
@@ -58,6 +59,8 @@ export const ALL_TOOLS: ToolDefinition[] = [
   crawlTransparencyTool,
   // The dated scale report. Read-only.
   scaleReportTool,
+  // Findings delivered into the tenant's Security Lake. Read-only.
+  securityLakeDeliveriesTool,
   getReplayReportTool,
   // Forensic collection: the plan, the collections on a case, and what one
   // found. Reads only; a collection is started by an approved

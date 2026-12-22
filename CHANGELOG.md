@@ -34,6 +34,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   workflow takes the reference run on a self-hosted runner labelled
   `aisoc-reference`. API at `/api/v1/performance/scale-report`, MCP tool
   `aisoc_scale_report`, a panel in Settings, Deployment.
+- **AiSOC findings can be delivered into Amazon Security Lake.** Each alert
+  becomes an OCSF 1.3.0 Detection Finding, written as Zstandard Parquet under
+  the custom source's location and partitioned by region, account and UTC
+  event day, with later changes delivered as updates or closes. Off until a
+  tenant sets the source in Settings; deliveries and failures are logged with
+  row counts and SHA-256. API under `/api/v1/security-lake`, MCP tool
+  `aisoc_security_lake_deliveries`, docs at `integrations/security-lake`.
+  Adds `pyarrow` to the API's dependencies.
 
 ### Fixed
 
