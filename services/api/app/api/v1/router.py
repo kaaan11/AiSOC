@@ -117,6 +117,7 @@ from app.api.v1.endpoints import (
     tenant_skills,
     tenants,
     threat_intel,
+    training,
     translation,
     triage_questions,
     usage,
@@ -500,6 +501,8 @@ api_router.include_router(ai_assets.router)
 # Sharing a case with outside responders, and the recipient's token-authenticated view.
 api_router.include_router(case_shares.router)
 api_router.include_router(case_shares.shared_router)
+# Training mode: blind re-runs of closed incidents, scored against what happened.
+api_router.include_router(training.router)
 api_router.include_router(ai_chat_compliance.router)
 
 # Case war rooms — depth 9.4. One action opens a Slack channel for a case,

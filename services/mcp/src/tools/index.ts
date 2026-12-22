@@ -11,6 +11,7 @@
 import { listActionsTool, previewActionTool } from "./actions.js";
 import { scaleReportTool } from "./scaleReport.js";
 import { caseSharesTool } from "./caseShares.js";
+import { trainingScoresTool } from "./training.js";
 import { getAlertTool, listAlertsTool } from "./alerts.js";
 import { forensicPlanTool, listForensicCollectionsTool, readForensicCollectionTool } from "./forensics.js";
 import {
@@ -54,6 +55,8 @@ export const ALL_TOOLS: ToolDefinition[] = [
   getDetectionRuleTool,
   drillTargetsTool,
   getInvestigationTool,
+  // Training mode scenarios and scores. Read-only.
+  trainingScoresTool,
   getTriageVerdictTool,
   crawlTransparencyTool,
   // The dated scale report. Read-only.

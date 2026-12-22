@@ -112,6 +112,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   shows the plan, requests a collection as an approval, and reads back a
   page of each artifact's rows; a new read verb, `get_forensic_collection`,
   and three read-only MCP tools expose the same.
+- **Training mode.** An analyst can work one of the tenant's own closed
+  incidents again from the alerts alone, with nothing that gives the ending
+  away, answer the verdict, severity, ATT&CK techniques and response actions,
+  and see the score against what the case recorded, part by part. Parts the
+  case never recorded are not scored. Attempts are personal; a lead with
+  `reports:read` sees the team's scores. A new Training page and the MCP tool
+  `aisoc_training_scores`.
 - **A KEV entry raises the alerts already on the exposed assets.** When
   the catalogue lists a CVE the tenant's scan data shows as unremediated,
   the exposure check now also finds the open alerts from the last 30 days
