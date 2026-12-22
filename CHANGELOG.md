@@ -34,6 +34,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   workflow takes the reference run on a self-hosted runner labelled
   `aisoc-reference`. API at `/api/v1/performance/scale-report`, MCP tool
   `aisoc_scale_report`, a panel in Settings, Deployment.
+- **Opt-in community rule precision.** Each rule's precision from analysts'
+  verdicts now shows on the tuning page, and deployments can pool it: with a
+  collector configured and a tenant's consent, only counts for shipped rules
+  leave, at a five-verdict floor, under a random deployment id, and a rule's
+  pooled figure is published only once three deployments contribute. Any
+  deployment can run the collector, which takes only operator-issued tokens.
+  API under `/api/v1/community/precision`, MCP tool `aisoc_rule_precision`,
+  docs at `concepts/community-precision`.
 
 ### Fixed
 

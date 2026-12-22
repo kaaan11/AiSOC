@@ -38,6 +38,7 @@ const sidebars: SidebarsConfig = {
         "concepts/retro-hunts",
         "concepts/learning-curve",
         "concepts/campaigns",
+        "concepts/community-precision",
         "concepts/hunting-agent",
         "concepts/scheduled-hunts",
         "concepts/automation-maturity",

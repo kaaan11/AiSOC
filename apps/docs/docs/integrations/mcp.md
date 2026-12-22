@@ -137,6 +137,7 @@ graph LR
 | `aisoc_list_alerts` | Page through alerts with filters (severity, status, time range). |
 | `aisoc_get_alert` | Full alert detail including enrichments and matched detections. |
 | `aisoc_scale_report` | The dated scale report from committed performance runs; not an SLO. |
+| `aisoc_rule_precision` | Each rule's precision here beside the pooled figure across deployments. |
 | `aisoc_list_cases` | Page through cases with filters (status, owner, priority). |
 | `aisoc_get_case` | Full case detail including timeline and linked alerts. |
 | `aisoc_drill_targets` | Techniques a purple-team drill should exercise first, from this tenant's own evidence. |
