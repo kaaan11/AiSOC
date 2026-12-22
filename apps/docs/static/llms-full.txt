@@ -309,6 +309,7 @@ It advertises 27 tools:
 - `aisoc_case_shares`
 - `aisoc_drill_targets`
 
+
 - `aisoc_ai_threat_coverage`
 - `aisoc_drill_targets`
 - `aisoc_explain_step`
