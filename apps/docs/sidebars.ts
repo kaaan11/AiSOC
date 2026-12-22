@@ -210,7 +210,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Detections",
-      items: ["detections/coverage", "detections/hello-hunt"],
+      items: ["detections/coverage", "detections/custom-rule-fixtures", "detections/hello-hunt"],
     },
     {
       type: "category",

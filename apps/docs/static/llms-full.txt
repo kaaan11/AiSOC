@@ -315,6 +315,7 @@ It advertises 27 tools:
 - `aisoc_get_detection_rule`
 - `aisoc_get_investigation`
 - `aisoc_get_replay_report`
+- `aisoc_get_rule_fixtures`
 - `aisoc_get_triage_verdict`
 - `aisoc_intel_crawl_transparency`
 - `aisoc_lake_query`
