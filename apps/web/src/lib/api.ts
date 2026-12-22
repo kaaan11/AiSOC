@@ -9021,6 +9021,8 @@ export const exposureDrillApi = {
       body: JSON.stringify(body),
       baseUrl: "",
     }),
+};
+
 // ── Custom rule fixtures ─────────────────────────────────────────────────────
 
 export interface RuleFixture {
