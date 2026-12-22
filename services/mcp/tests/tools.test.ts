@@ -55,6 +55,8 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  // Per-tenant data residency.
+  "aisoc_residency_posture",
 ] as const;
 
 describe("tool registry", () => {
