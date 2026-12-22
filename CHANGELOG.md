@@ -34,6 +34,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   workflow takes the reference run on a self-hosted runner labelled
   `aisoc-reference`. API at `/api/v1/performance/scale-report`, MCP tool
   `aisoc_scale_report`, a panel in Settings, Deployment.
+- **Federated search queries data lakes in place.** A new Security Data Lake
+  connector runs federated searches as SQL where the data lives: Amazon
+  Security Lake through Athena, a Databricks SQL warehouse, or BigQuery; and
+  the Snowflake connector answers from a `lake_table` it names. Nothing is
+  copied or polled, and a failed query fails its source rather than reading
+  as no matches. Indicator searches use OCSF column paths. The MCP tool
+  `aisoc_federated_search` exposes the same search.
 
 ### Fixed
 
