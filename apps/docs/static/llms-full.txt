@@ -305,6 +305,7 @@ Cody. It speaks stdio JSON-RPC and translates tool calls into AiSOC REST calls;
 the API key stays on the machine running the server.
 
 It advertises 27 tools:
+It advertises 25 tools:
 
 - `aisoc_case_shares`
 - `aisoc_drill_targets`
