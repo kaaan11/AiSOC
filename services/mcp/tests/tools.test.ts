@@ -55,6 +55,8 @@ const EXPECTED_TOOLS = [
   "aisoc_forensic_collection_plan",
   "aisoc_list_forensic_collections",
   "aisoc_read_forensic_collection",
+  // Coverage gaps ranked by the groups that target this tenant.
+  "aisoc_threat_informed_gaps",
 ] as const;
 
 describe("tool registry", () => {
